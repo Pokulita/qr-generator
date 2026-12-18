@@ -104,17 +104,16 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-.field-hint {
-  margin: 8px 0 0;
-  color: #657168;
-  font-size: 0.82rem;
-}
-
 .form-message {
   min-height: 1.3em;
   margin: 8px 0 0;
   color: #8a352d;
   font-size: 0.84rem;
+}
+
+.form-message:empty {
+  min-height: 0;
+  margin-top: 0;
 }
 
 .color-controls {
@@ -148,10 +147,6 @@ button:focus-visible {
 
 .output-scale-control {
   grid-column: 1 / -1;
-}
-
-.output-scale-control .field-hint {
-  margin-bottom: 0;
 }
 
 .transparency-control {
@@ -344,11 +339,11 @@ button:focus-visible {
 @media (max-width: 720px) {
   .app-shell {
     width: min(100% - 32px, 520px);
-    padding-top: 42px;
+    padding-top: 22px;
   }
 
   .page-header {
-    margin-bottom: 27px;
+    margin-bottom: 16px;
   }
 
   .workspace {
@@ -357,7 +352,28 @@ button:focus-visible {
   }
 
   .panel {
-    padding: 22px;
+    padding: 18px;
+  }
+
+  h2 {
+    margin-bottom: 14px;
+  }
+
+  label {
+    margin-bottom: 6px;
+  }
+
+  textarea {
+    min-height: 80px;
+  }
+
+  .color-controls {
+    gap: 12px;
+    margin: 12px 0 16px;
+  }
+
+  .checkbox-control {
+    margin-top: 8px;
   }
 
   .preview-area {
@@ -368,10 +384,24 @@ button:focus-visible {
 @media (max-width: 380px) {
   .app-shell {
     width: min(100% - 24px, 520px);
+    padding-top: 18px;
   }
 
   .panel {
-    padding: 18px;
+    padding: 16px;
+  }
+
+  .editor-panel h2 {
+    margin-bottom: 12px;
+  }
+
+  textarea {
+    min-height: 72px;
+  }
+
+  .color-controls {
+    gap: 10px;
+    margin: 10px 0 14px;
   }
 
   .preview-heading-row {
