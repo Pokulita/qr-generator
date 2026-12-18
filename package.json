@@ -10,5 +10,8 @@
   },
   "devDependencies": {
     "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
   }
 }

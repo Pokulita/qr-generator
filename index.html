@@ -61,14 +61,23 @@
         <section class="panel preview-panel" aria-labelledby="preview-heading">
           <div class="preview-heading-row">
             <h2 id="preview-heading">Preview</h2>
-            <span class="preview-status">Waiting for content</span>
+            <span class="preview-status" id="preview-status">Waiting for content</span>
           </div>
           <div class="preview-area" aria-live="polite">
-            <div class="preview-placeholder" aria-hidden="true">
+            <div class="preview-placeholder" id="preview-placeholder" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span>
               <span></span><span></span><span></span><span></span>
             </div>
-            <p>Your QR code will appear here.</p>
+            <p id="preview-empty-message">Your QR code will appear here.</p>
+            <canvas
+              class="qr-canvas"
+              id="qr-canvas"
+              role="img"
+              aria-label="Generated QR code preview"
+              hidden
+            >
+              QR code preview
+            </canvas>
           </div>
           <button class="secondary-button" type="button" disabled>
             Download PNG
