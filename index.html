@@ -23,7 +23,7 @@
             <textarea
               id="qr-content"
               name="content"
-              rows="5"
+              rows="3"
               placeholder="https://example.com or any text"
               required
               aria-describedby="content-hint"
@@ -51,6 +51,63 @@
                   type="color"
                   value="#ffffff"
                 />
+              </div>
+              <div class="color-control output-scale-control">
+                <label for="output-scale">Output scale</label>
+                <select
+                  id="output-scale"
+                  name="output-scale"
+                  aria-describedby="output-scale-hint"
+                >
+                  <option value="3">Compact</option>
+                  <option value="4" selected>Standard</option>
+                  <option value="6">High resolution</option>
+                </select>
+                <p class="field-hint" id="output-scale-hint">
+                  Larger scales create larger PNG files.
+                </p>
+              </div>
+              <div class="color-control transparency-control">
+                <label for="background-transparency">Background transparency</label>
+                <div class="transparency-inputs">
+                  <input
+                    id="background-transparency"
+                    name="background-transparency"
+                    type="range"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="0"
+                    aria-describedby="background-transparency-hint"
+                  />
+                  <label class="percentage-input">
+                    <span class="visually-hidden">Background transparency percentage</span>
+                    <input
+                      id="background-transparency-value"
+                      name="background-transparency-value"
+                      type="number"
+                      min="0"
+                      max="100"
+                      step="1"
+                      value="0"
+                      required
+                      aria-describedby="background-transparency-hint"
+                    />
+                    <span aria-hidden="true">%</span>
+                  </label>
+                </div>
+                <p class="field-hint" id="background-transparency-hint">
+                  0% is opaque; 100% is transparent. Use a light surface behind
+                  transparent QR codes for scanning.
+                </p>
+                <label class="checkbox-control">
+                  <input
+                    id="full-transparent-background"
+                    name="full-transparent-background"
+                    type="checkbox"
+                  />
+                  Make background fully transparent
+                </label>
               </div>
             </div>
 
