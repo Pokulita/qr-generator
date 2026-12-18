@@ -236,6 +236,30 @@ button:focus-visible {
   opacity: 0.8;
 }
 
+.secondary-button.is-ready {
+  border-color: #245c39;
+  color: #fff;
+  background: #245c39;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgb(36 92 57 / 16%);
+}
+
+.secondary-button.is-ready:hover {
+  background: #1c4b2e;
+}
+
+.download-message {
+  min-height: 1.3em;
+  margin: 8px 0 0;
+  color: #657168;
+  font-size: 0.84rem;
+  text-align: center;
+}
+
+.download-message.has-error {
+  color: #8a352d;
+}
+
 @media (max-width: 720px) {
   .app-shell {
     width: min(100% - 32px, 520px);

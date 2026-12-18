@@ -79,9 +79,20 @@
               QR code preview
             </canvas>
           </div>
-          <button class="secondary-button" type="button" disabled>
+          <button
+            class="secondary-button"
+            id="download-button"
+            type="button"
+            disabled
+          >
             Download PNG
           </button>
+          <p
+            class="download-message"
+            id="download-message"
+            role="status"
+            aria-live="polite"
+          ></p>
         </section>
       </div>
 
