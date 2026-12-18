@@ -14,7 +14,6 @@
 }
 
 body {
-  min-width: 320px;
   min-height: 100vh;
   margin: 0;
 }
@@ -94,14 +93,14 @@ textarea {
 }
 
 textarea::placeholder {
-  color: #77827a;
+  color: #657168;
 }
 
 textarea:focus-visible,
 input:focus-visible,
 select:focus-visible,
 button:focus-visible {
-  outline: 3px solid #78a887;
+  outline: 3px solid #456f50;
   outline-offset: 3px;
 }
 
