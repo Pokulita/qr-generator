@@ -2,12 +2,81 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>qr-generator</title>
+    <meta
+      name="description"
+      content="Create QR codes for text and URLs right in your browser."
+    />
+    <title>QR Generator</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main class="app-shell">
+      <header class="page-header">
+        <h1>QR Code Generator</h1>
+      </header>
+
+      <div class="workspace">
+        <section class="panel editor-panel" aria-labelledby="editor-heading">
+          <h2 id="editor-heading">Your content</h2>
+          <form id="generator-form">
+            <label for="qr-content">Text or URL</label>
+            <textarea
+              id="qr-content"
+              name="content"
+              rows="5"
+              placeholder="https://example.com or any text"
+              required
+              aria-describedby="content-hint"
+            ></textarea>
+            <p class="field-hint" id="content-hint">
+              Enter the information you want to share.
+            </p>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+
+            <div class="color-controls">
+              <div class="color-control">
+                <label for="foreground-color">QR color</label>
+                <input
+                  id="foreground-color"
+                  name="foreground-color"
+                  type="color"
+                  value="#17231c"
+                />
+              </div>
+              <div class="color-control">
+                <label for="background-color">Background color</label>
+                <input
+                  id="background-color"
+                  name="background-color"
+                  type="color"
+                  value="#ffffff"
+                />
+              </div>
+            </div>
+
+            <button class="primary-button" type="submit">Generate QR code</button>
+          </form>
+        </section>
+
+        <section class="panel preview-panel" aria-labelledby="preview-heading">
+          <div class="preview-heading-row">
+            <h2 id="preview-heading">Preview</h2>
+            <span class="preview-status">Waiting for content</span>
+          </div>
+          <div class="preview-area" aria-live="polite">
+            <div class="preview-placeholder" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <p>Your QR code will appear here.</p>
+          </div>
+          <button class="secondary-button" type="button" disabled>
+            Download PNG
+          </button>
+        </section>
+      </div>
+
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
